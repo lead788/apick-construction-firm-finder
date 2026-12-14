@@ -1,0 +1,25 @@
+{
+  "name": "apick-construction-firm-finder",
+  "version": "1.0.0",
+  "description": "건설업체 찾기 — 건설·인테리어 업체를 지역별로 검색해 협력사 후보 목록을 만듭니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "construction-firm-finder": "bin/construction-firm-finder.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/construction-firm-finder.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "lead",
+    "business"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
